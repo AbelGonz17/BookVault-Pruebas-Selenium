@@ -1,0 +1,13 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+
+## Visual Studio / Rider / VS Code
+.vs/
+.idea/
+*.swp
+
+## Resultados de pruebas (se regeneran al correr dotnet test)
+TestResults/
