@@ -1,0 +1,968 @@
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+ <title>BookVault - Pruebas Automatizadas con Selenium</title>
+ <link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c439bdbc7bade3d85af3b90e9e69c30ebc87445f/commons/img/logo.png">
+ <link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c439bdbc7bade3d85af3b90e9e69c30ebc87445f/commons/img/logo.png">
+ <link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@78fa5a2421587b8228150e93142e5ba97178e85b/spark/css/spark-style.css" rel="stylesheet" />
+ <link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+ <script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@78fa5a2421587b8228150e93142e5ba97178e85b/spark/js/jsontree.js"></script>
+ <style></style>
+</head>
+<body class="spa  standard">
+ <div class="app">
+  <div class="layout">
+   <div class="header navbar">
+ <div class="vheader">
+  <div class="nav-logo">
+   <a href="#">
+	 <div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c43b89d03a7c43dae8bb8f0f078bad1997af6b3b/commons/img/logo.png')"></div>
+   </a>
+  </div>
+  <ul class="nav-left">
+   <li class="search-box">
+	<a class="search-toggle" href="#"><i class="search-icon fa fa-search"></i><i class="search-icon-close fa fa-close"></i></a>
+   </li>
+   <li class="search-input">
+    <input id="search-tests" class="form-control" type="text" placeholder="Search...">
+   </li>
+  </ul>
+  <ul class="nav-right">
+   <li class="m-r-10"><a href="#"><span class="badge badge-primary">Login + CRUD de Libros</span></a></li>
+   <li class="m-r-10">
+    <a href="#"><span class="badge badge-primary">02/12/2026 17:40:49</span></a>
+   </li>
+  </ul>
+ </div>
+</div>
+   <div class="side-nav">
+ <div class="side-nav-inner">
+  <ul class="side-nav-menu">
+   <li class="nav-item dropdown" onclick="toggleView('test-view')">
+    <a id="nav-test" class="dropdown-toggle" href="#">
+     <span class="ico"><i class="fa fa-list"></i></span>
+    </a>
+   </li>
+   <li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+    <a id="nav-dashboard" class="dropdown-toggle" href="#">
+     <span class="ico"><i class="fa fa-bar-chart"></i></span>
+    </a>
+   </li>
+  </ul>
+ </div>
+</div>
+
+   <div class="vcontainer">
+    <div class="main-content">
+     
+
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+      <ul class="tools pull-left">
+        <li><a href="#"><span class="font-size-14">Tests</span></a></li>
+      </ul>
+      <ul class="tools text-right">
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+          <ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+ <a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>             <div class="dropdown-divider"></div>
+            <a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+          </ul>
+        </li>
+      </ul>
+    </div>
+    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item" status="pass" test-id="1"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Crear_CaminoFeliz_LibroApareceEnElListado</p>
+            <p class="text-sm">
+              <span>17:40:49</span> / <span>8728,5 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">Crear_CaminoFeliz_LibroApareceEnElListado</h5>
+                  <span class='badge badge-success'>02/12/2026 17:40:49</span>
+                  <span class='badge badge-danger'>02/12/2026 17:40:58</span>
+                  <span class='badge badge-default'>8728,5 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+ <div class="m-t-10 m-l-5">HU-02 - Crear libro: ISBN, título, autor, categoría, precio y stock.</div>               </div>
+            </div>
+
+
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas\Crear_CaminoFeliz_LibroApareceEnElListado_20261202_174058_254.png' src="Capturas\Crear_CaminoFeliz_LibroApareceEnElListado_20261202_174058_254.png">
+  </div>
+ </div>
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>dic 02, 2026 17:40:58</td>
+        <td>
+Escenario completado correctamente.        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="2"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Crear_Limite_ValoresEnElLimiteMinimoValido_SeCreaCorrectamente</p>
+            <p class="text-sm">
+              <span>17:40:58</span> / <span>8602,57 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">Crear_Limite_ValoresEnElLimiteMinimoValido_SeCreaCorrectamente</h5>
+                  <span class='badge badge-success'>02/12/2026 17:40:58</span>
+                  <span class='badge badge-danger'>02/12/2026 17:41:07</span>
+                  <span class='badge badge-default'>8602,57 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+ <div class="m-t-10 m-l-5">HU-02 - Crear libro: ISBN, título, autor, categoría, precio y stock.</div>               </div>
+            </div>
+
+
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas\Crear_Limite_ValoresEnElLimiteMinimoValido_SeCreaCorrectamente_20261202_174107_087.png' src="Capturas\Crear_Limite_ValoresEnElLimiteMinimoValido_SeCreaCorrectamente_20261202_174107_087.png">
+  </div>
+ </div>
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>dic 02, 2026 17:41:07</td>
+        <td>
+Escenario completado correctamente.        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="3"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Crear_Negativa_FormularioVacio_MuestraTodosLosErroresYNoCrea</p>
+            <p class="text-sm">
+              <span>17:41:08</span> / <span>2811,11 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">Crear_Negativa_FormularioVacio_MuestraTodosLosErroresYNoCrea</h5>
+                  <span class='badge badge-success'>02/12/2026 17:41:08</span>
+                  <span class='badge badge-danger'>02/12/2026 17:41:11</span>
+                  <span class='badge badge-default'>2811,11 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+ <div class="m-t-10 m-l-5">HU-02 - Crear libro: ISBN, título, autor, categoría, precio y stock.</div>               </div>
+            </div>
+
+
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas\Crear_Negativa_FormularioVacio_MuestraTodosLosErroresYNoCrea_20261202_174111_110.png' src="Capturas\Crear_Negativa_FormularioVacio_MuestraTodosLosErroresYNoCrea_20261202_174111_110.png">
+  </div>
+ </div>
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>dic 02, 2026 17:41:11</td>
+        <td>
+Escenario completado correctamente.        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="4"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Editar_CaminoFeliz_ActualizaTituloPrecioYStock_SeReflejaEnElListado</p>
+            <p class="text-sm">
+              <span>17:41:24</span> / <span>14416,25 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">Editar_CaminoFeliz_ActualizaTituloPrecioYStock_SeReflejaEnElListado</h5>
+                  <span class='badge badge-success'>02/12/2026 17:41:24</span>
+                  <span class='badge badge-danger'>02/12/2026 17:41:39</span>
+                  <span class='badge badge-default'>14416,25 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+ <div class="m-t-10 m-l-5">HU-04 - Editar libro: actualizar título, precio y stock de un libro existente.</div>               </div>
+            </div>
+
+
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas\Editar_CaminoFeliz_ActualizaTituloPrecioYStock_SeReflejaEnElListado_20261202_174139_264.png' src="Capturas\Editar_CaminoFeliz_ActualizaTituloPrecioYStock_SeReflejaEnElListado_20261202_174139_264.png">
+  </div>
+ </div>
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>dic 02, 2026 17:41:39</td>
+        <td>
+Escenario completado correctamente.        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="5"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Editar_Limite_ActualizaStockAMinimoYMaximoPermitido_SeGuardaCorrectamente</p>
+            <p class="text-sm">
+              <span>17:41:39</span> / <span>20080,57 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">Editar_Limite_ActualizaStockAMinimoYMaximoPermitido_SeGuardaCorrectamente</h5>
+                  <span class='badge badge-success'>02/12/2026 17:41:39</span>
+                  <span class='badge badge-danger'>02/12/2026 17:41:59</span>
+                  <span class='badge badge-default'>20080,57 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+ <div class="m-t-10 m-l-5">HU-04 - Editar libro: actualizar título, precio y stock de un libro existente.</div>               </div>
+            </div>
+
+
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas\Editar_Limite_ActualizaStockAMinimoYMaximoPermitido_SeGuardaCorrectamente_20261202_174159_630.png' src="Capturas\Editar_Limite_ActualizaStockAMinimoYMaximoPermitido_SeGuardaCorrectamente_20261202_174159_630.png">
+  </div>
+ </div>
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>dic 02, 2026 17:41:59</td>
+        <td>
+Escenario completado correctamente.        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="6"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Editar_Negativa_TituloVacio_RechazaElCambioYMantieneElOriginal</p>
+            <p class="text-sm">
+              <span>17:41:59</span> / <span>13641,38 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">Editar_Negativa_TituloVacio_RechazaElCambioYMantieneElOriginal</h5>
+                  <span class='badge badge-success'>02/12/2026 17:41:59</span>
+                  <span class='badge badge-danger'>02/12/2026 17:42:13</span>
+                  <span class='badge badge-default'>13641,38 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+ <div class="m-t-10 m-l-5">HU-04 - Editar libro: actualizar título, precio y stock de un libro existente.</div>               </div>
+            </div>
+
+
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas\Editar_Negativa_TituloVacio_RechazaElCambioYMantieneElOriginal_20261202_174213_502.png' src="Capturas\Editar_Negativa_TituloVacio_RechazaElCambioYMantieneElOriginal_20261202_174213_502.png">
+  </div>
+ </div>
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>dic 02, 2026 17:42:13</td>
+        <td>
+Escenario completado correctamente.        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="7"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Eliminar_CaminoFeliz_ConfirmaYElLibroDesaparece</p>
+            <p class="text-sm">
+              <span>17:42:13</span> / <span>19142,13 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">Eliminar_CaminoFeliz_ConfirmaYElLibroDesaparece</h5>
+                  <span class='badge badge-success'>02/12/2026 17:42:13</span>
+                  <span class='badge badge-danger'>02/12/2026 17:42:32</span>
+                  <span class='badge badge-default'>19142,13 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=7</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+ <div class="m-t-10 m-l-5">HU-05 - Eliminar libro: confirmación y cancelación del modal de borrado.</div>               </div>
+            </div>
+
+
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas\Eliminar_CaminoFeliz_ConfirmaYElLibroDesaparece_20261202_174232_865.png' src="Capturas\Eliminar_CaminoFeliz_ConfirmaYElLibroDesaparece_20261202_174232_865.png">
+  </div>
+ </div>
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>dic 02, 2026 17:42:32</td>
+        <td>
+Escenario completado correctamente.        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="8"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Eliminar_Limite_EliminaTodosLosLibrosDeUnaBusqueda_QuedaEnEstadoVacio</p>
+            <p class="text-sm">
+              <span>17:42:33</span> / <span>48233,98 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">Eliminar_Limite_EliminaTodosLosLibrosDeUnaBusqueda_QuedaEnEstadoVacio</h5>
+                  <span class='badge badge-success'>02/12/2026 17:42:33</span>
+                  <span class='badge badge-danger'>02/12/2026 17:43:21</span>
+                  <span class='badge badge-default'>48233,98 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+ <div class="m-t-10 m-l-5">HU-05 - Eliminar libro: confirmación y cancelación del modal de borrado.</div>               </div>
+            </div>
+
+
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas\Eliminar_Limite_EliminaTodosLosLibrosDeUnaBusqueda_QuedaEnEstadoVacio_20261202_174321_361.png' src="Capturas\Eliminar_Limite_EliminaTodosLosLibrosDeUnaBusqueda_QuedaEnEstadoVacio_20261202_174321_361.png">
+  </div>
+ </div>
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>dic 02, 2026 17:43:21</td>
+        <td>
+Escenario completado correctamente.        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="9"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Eliminar_Negativa_CancelaYElLibroPermanece</p>
+            <p class="text-sm">
+              <span>17:43:21</span> / <span>13523,11 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">Eliminar_Negativa_CancelaYElLibroPermanece</h5>
+                  <span class='badge badge-success'>02/12/2026 17:43:21</span>
+                  <span class='badge badge-danger'>02/12/2026 17:43:35</span>
+                  <span class='badge badge-default'>13523,11 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=9</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+ <div class="m-t-10 m-l-5">HU-05 - Eliminar libro: confirmación y cancelación del modal de borrado.</div>               </div>
+            </div>
+
+
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas\Eliminar_Negativa_CancelaYElLibroPermanece_20261202_174335_132.png' src="Capturas\Eliminar_Negativa_CancelaYElLibroPermanece_20261202_174335_132.png">
+  </div>
+ </div>
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>dic 02, 2026 17:43:35</td>
+        <td>
+Escenario completado correctamente.        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="10"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Listar_CaminoFeliz_BuscaPorTituloYEncuentraElLibroCreado</p>
+            <p class="text-sm">
+              <span>17:43:35</span> / <span>8352,48 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">Listar_CaminoFeliz_BuscaPorTituloYEncuentraElLibroCreado</h5>
+                  <span class='badge badge-success'>02/12/2026 17:43:35</span>
+                  <span class='badge badge-danger'>02/12/2026 17:43:43</span>
+                  <span class='badge badge-default'>8352,48 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=10</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+ <div class="m-t-10 m-l-5">HU-03 - Listar y consultar libros: búsqueda por título/autor y filtro por categoría.</div>               </div>
+            </div>
+
+
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas\Listar_CaminoFeliz_BuscaPorTituloYEncuentraElLibroCreado_20261202_174343_675.png' src="Capturas\Listar_CaminoFeliz_BuscaPorTituloYEncuentraElLibroCreado_20261202_174343_675.png">
+  </div>
+ </div>
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>dic 02, 2026 17:43:43</td>
+        <td>
+Escenario completado correctamente.        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="11"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Listar_Limite_BusquedaDeUnSoloCaracterYLimpiarFiltros_RestauraElListadoCompleto</p>
+            <p class="text-sm">
+              <span>17:43:43</span> / <span>8536,43 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">Listar_Limite_BusquedaDeUnSoloCaracterYLimpiarFiltros_RestauraElListadoCompleto</h5>
+                  <span class='badge badge-success'>02/12/2026 17:43:43</span>
+                  <span class='badge badge-danger'>02/12/2026 17:43:52</span>
+                  <span class='badge badge-default'>8536,43 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=11</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+ <div class="m-t-10 m-l-5">HU-03 - Listar y consultar libros: búsqueda por título/autor y filtro por categoría.</div>               </div>
+            </div>
+
+
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas\Listar_Limite_BusquedaDeUnSoloCaracterYLimpiarFiltros_RestauraElListadoCompleto_20261202_174352_355.png' src="Capturas\Listar_Limite_BusquedaDeUnSoloCaracterYLimpiarFiltros_RestauraElListadoCompleto_20261202_174352_355.png">
+  </div>
+ </div>
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>dic 02, 2026 17:43:52</td>
+        <td>
+Escenario completado correctamente.        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="12"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Listar_Negativa_BusquedaSinCoincidencias_MuestraEstadoVacio</p>
+            <p class="text-sm">
+              <span>17:43:52</span> / <span>7287,99 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">Listar_Negativa_BusquedaSinCoincidencias_MuestraEstadoVacio</h5>
+                  <span class='badge badge-success'>02/12/2026 17:43:52</span>
+                  <span class='badge badge-danger'>02/12/2026 17:43:59</span>
+                  <span class='badge badge-default'>7287,99 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=12</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+ <div class="m-t-10 m-l-5">HU-03 - Listar y consultar libros: búsqueda por título/autor y filtro por categoría.</div>               </div>
+            </div>
+
+
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas\Listar_Negativa_BusquedaSinCoincidencias_MuestraEstadoVacio_20261202_174359_858.png' src="Capturas\Listar_Negativa_BusquedaSinCoincidencias_MuestraEstadoVacio_20261202_174359_858.png">
+  </div>
+ </div>
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>dic 02, 2026 17:43:59</td>
+        <td>
+Escenario completado correctamente.        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="13"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Login_CaminoFeliz_CredencialesValidas_RedirigeAlInventario</p>
+            <p class="text-sm">
+              <span>17:44:00</span> / <span>2405,14 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">Login_CaminoFeliz_CredencialesValidas_RedirigeAlInventario</h5>
+                  <span class='badge badge-success'>02/12/2026 17:44:00</span>
+                  <span class='badge badge-danger'>02/12/2026 17:44:02</span>
+                  <span class='badge badge-default'>2405,14 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=13</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+ <div class="m-t-10 m-l-5">HU-01 - Inicio de sesión: correo y contraseña de administrador.</div>               </div>
+            </div>
+
+
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas\Login_CaminoFeliz_CredencialesValidas_RedirigeAlInventario_20261202_174402_437.png' src="Capturas\Login_CaminoFeliz_CredencialesValidas_RedirigeAlInventario_20261202_174402_437.png">
+  </div>
+ </div>
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>dic 02, 2026 17:44:02</td>
+        <td>
+Escenario completado correctamente.        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="14"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Login_Limite_ContrasenaDeCincoVsSeisCaracteres_ValidaElMinimoPermitido</p>
+            <p class="text-sm">
+              <span>17:44:02</span> / <span>6829,56 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">Login_Limite_ContrasenaDeCincoVsSeisCaracteres_ValidaElMinimoPermitido</h5>
+                  <span class='badge badge-success'>02/12/2026 17:44:02</span>
+                  <span class='badge badge-danger'>02/12/2026 17:44:09</span>
+                  <span class='badge badge-default'>6829,56 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=14</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+ <div class="m-t-10 m-l-5">HU-01 - Inicio de sesión: correo y contraseña de administrador.</div>               </div>
+            </div>
+
+
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas\Login_Limite_ContrasenaDeCincoVsSeisCaracteres_ValidaElMinimoPermitido_20261202_174409_445.png' src="Capturas\Login_Limite_ContrasenaDeCincoVsSeisCaracteres_ValidaElMinimoPermitido_20261202_174409_445.png">
+  </div>
+ </div>
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>dic 02, 2026 17:44:09</td>
+        <td>
+Escenario completado correctamente.        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="15"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Login_Negativa_ContrasenaIncorrecta_MuestraMensajeDeError</p>
+            <p class="text-sm">
+              <span>17:44:09</span> / <span>1717,14 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">Login_Negativa_ContrasenaIncorrecta_MuestraMensajeDeError</h5>
+                  <span class='badge badge-success'>02/12/2026 17:44:09</span>
+                  <span class='badge badge-danger'>02/12/2026 17:44:11</span>
+                  <span class='badge badge-default'>1717,14 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=15</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+ <div class="m-t-10 m-l-5">HU-01 - Inicio de sesión: correo y contraseña de administrador.</div>               </div>
+            </div>
+
+
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas\Login_Negativa_ContrasenaIncorrecta_MuestraMensajeDeError_20261202_174411_344.png' src="Capturas\Login_Negativa_ContrasenaIncorrecta_MuestraMensajeDeError_20261202_174411_344.png">
+  </div>
+ </div>
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>dic 02, 2026 17:44:11</td>
+        <td>
+Escenario completado correctamente.        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="test-content scrollable">
+    <div class="test-content-tools">
+      <ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+    </div>
+    <div class="test-content-detail"><div class="detail-body"></div></div>
+  </div>
+</div>
+
+     
+
+<div class="container-fluid p-4 view dashboard-view">
+  <div class="row">
+    <div class="col-md-3">
+      <div class="card"><div class="card-body">
+          <p class="m-b-0">Started</p>
+          <h3>02/12/2026 17:40:49</h3>
+      </div></div>
+    </div>
+    <div class="col-md-3">
+      <div class="card"><div class="card-body">
+          <p class="m-b-0">Ended</p>
+          <h3>02/12/2026 17:44:11</h3>
+      </div></div>
+    </div>
+    <div class="col-md-3">
+      <div class="card"><div class="card-body">
+          <p class="m-b-0 text-pass">Tests Passed</p>
+          <h3>15</h3>
+      </div></div>
+    </div>
+    <div class="col-md-3">
+      <div class="card"><div class="card-body">
+          <p class="m-b-0 text-fail">Tests Failed</p>
+          <h3>0</h3>
+      </div></div>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-md-6">
+      <div class="card">
+        <div class="card-header">
+          <h6 class="card-title">Tests</h6>
+        </div>
+        <div class="card-body">
+          <div class="">
+            <canvas id='parent-analysis' width='115' height='90'></canvas>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div><small data-tooltip='1%'>
+            <b>15</b> tests passed
+            </small>
+          </div>
+          <div>
+            <small data-tooltip='0%'><b>0</b> tests failed, 
+            <b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+            </small>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card">
+        <div class="card-header">
+          <h6 class="card-title">Log events</h6>
+        </div>
+        <div class="card-body">
+          <div class="">
+            <canvas id='events-analysis' width='115' height='90'></canvas>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div><small data-tooltip='1%'><b>15</b> events passed</small></div>
+          <div>
+            <small data-tooltip='0%'><b>0</b> events failed, 
+            <b data-tooltip='%'>0</b> others
+            </small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="row"><div class="col-md-12">
+    <div class="card"><div class="card-header"><p>Timeline</p></div>
+      <div class="card-body pt-0"><div>
+        <canvas id="timeline" height="120"></canvas>
+      </div></div>
+    </div>
+  </div></div>
+  <script>
+	var timeline = { "Crear_CaminoFeliz_LibroApareceEnElListado":8728,5011,"Crear_Limite_ValoresEnElLimiteMinimoValido_SeCreaCorrectamente":8602,5744,"Crear_Negativa_FormularioVacio_MuestraTodosLosErroresYNoCrea":2811,1069,"Editar_CaminoFeliz_ActualizaTituloPrecioYStock_SeReflejaEnElListado":14416,2543,"Editar_Limite_ActualizaStockAMinimoYMaximoPermitido_SeGuardaCorrectamente":20080,5722,"Editar_Negativa_TituloVacio_RechazaElCambioYMantieneElOriginal":13641,375,"Eliminar_CaminoFeliz_ConfirmaYElLibroDesaparece":19142,1343,"Eliminar_Limite_EliminaTodosLosLibrosDeUnaBusqueda_QuedaEnEstadoVacio":48233,9826,"Eliminar_Negativa_CancelaYElLibroPermanece":13523,1121,"Listar_CaminoFeliz_BuscaPorTituloYEncuentraElLibroCreado":8352,4841,"Listar_Limite_BusquedaDeUnSoloCaracterYLimpiarFiltros_RestauraElListadoCompleto":8536,4298,"Listar_Negativa_BusquedaSinCoincidencias_MuestraEstadoVacio":7287,9877,"Login_CaminoFeliz_CredencialesValidas_RedirigeAlInventario":2405,1354,"Login_Limite_ContrasenaDeCincoVsSeisCaracteres_ValidaElMinimoPermitido":6829,565,"Login_Negativa_ContrasenaIncorrecta_MuestraMensajeDeError":1717,1436 };
+  </script>
+  <div class="row">
+      <div class="col-md-4 sysenv-container">
+      <div class="card">
+        <div class="card-header"><p>System/Environment</p></div>
+        <div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+          <thead><tr class="bg-gray"><th>Name</th><th>Value</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Proyecto</td>
+              <td>BookVault</td>
+            </tr>
+            <tr>
+              <td>Materia</td>
+              <td>Programacion III - Tarea 4</td>
+            </tr>
+          </tbody>
+        </table></div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  var statusGroup = {
+    parentCount: 15,
+    childCount: 0,
+    grandChildCount: 0,
+    eventsCount: 15,
+
+passParent:15,failParent:0,warningParent:0,skipParent:0,    
+passChild:0,failChild:0,warningChild:0,skipChild:0,infoChild:0,    
+passGrandChild:0,failGrandChild:0,warningGrandChild:0,skipGrandChild:0,infoGrandChild:0,    
+passEvents:15,failEvents:0,warningEvents:0,skipEvents:0,infoEvents:0,  };
+</script>
+
+    </div>
+   </div>
+  </div>
+ </div>
+ <script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c439bdbc7bade3d85af3b90e9e69c30ebc87445f/spark/js/spark-script.js"></script>
+<script type='text/javascript'></script>
+</body>
+</html>

@@ -6,7 +6,11 @@ public static class ScreenshotHelper
 {
     /// <summary>
     /// Toma una captura de pantalla y la guarda en Reportes/Capturas.
-    /// Devuelve la ruta del archivo guardado, para adjuntarla al reporte HTML.
+    /// Devuelve la ruta RELATIVA (Capturas/archivo.png) para adjuntarla al
+    /// reporte HTML: reporte.html y la carpeta Capturas siempre viajan juntos
+    /// (incluso si se copia la carpeta Reportes a otra ubicacion o maquina),
+    /// asi que una ruta relativa es la unica que funciona en cualquier lado.
+    /// Una ruta absoluta (C:\Users\...) solo funcionaria en esta misma maquina.
     /// </summary>
     public static string Capturar(IWebDriver driver, string nombreEscenario)
     {
@@ -19,7 +23,7 @@ public static class ScreenshotHelper
         var captura = ((ITakesScreenshot)driver).GetScreenshot();
         captura.SaveAsFile(rutaCompleta);
 
-        return rutaCompleta;
+        return Path.Combine("Capturas", nombreArchivo);
     }
 
     private static string Sanear(string texto)

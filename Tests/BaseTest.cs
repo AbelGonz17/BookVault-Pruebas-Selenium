@@ -26,6 +26,16 @@ public abstract class BaseTest
         Driver = DriverFactory.CrearChromeDriver();
     }
 
+    // Se ejecuta una vez al terminar todas las pruebas de cada clase (Login,
+    // Crear, Listar, Editar, Eliminar). Sin esto, ExtentReports arma el
+    // reporte en memoria pero nunca lo escribe a disco: Reportes/reporte.html
+    // no llega a existir.
+    [OneTimeTearDown]
+    public void EscribirReporteFinal()
+    {
+        ExtentReportManager.Flush();
+    }
+
     [TearDown]
     public void FinalizarPrueba()
     {
